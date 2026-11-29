@@ -668,6 +668,14 @@ A: Hermann von Helmholtz
 
 Q: Name?
 
+![](<images/Hideki Tojo.webp>)
+
+A: Hideki Tojo
+
+---
+
+Q: Name?
+
 ![](<images/Hugh Everett.jpg>)
 
 A: Hugh Everett
