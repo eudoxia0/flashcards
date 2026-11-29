@@ -29,3 +29,8 @@ D: the idea that we should defer to a superintelligence because it occupies a su
 
 T: indirect normativity
 D: an approach to AI alignment where the AI is aligned, not to a value system, but to a process for discovering a value system.
+
+---
+
+T: machine hermeneutics.
+D: the study of AI discoveries and inventions.
