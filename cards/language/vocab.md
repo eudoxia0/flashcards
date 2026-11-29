@@ -809,3 +809,8 @@ D: the spring and autumn mud season in Eastern Europe.
 
 Q: hermeneutics
 A: The study of interpretation.
+
+---
+
+T: transhumance
+D: the seasonal movement of livestock between fixed pastures.
