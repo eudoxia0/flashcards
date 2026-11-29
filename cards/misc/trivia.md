@@ -955,3 +955,7 @@ D: an cable railway on a slope, with two cars that counterweight each other.
 ---
 
 C: The mountain range separating [Spain] and [France] is [the Pyrenees].
+
+---
+
+C: The mountain ranges down the length of Italy are called the [Apennines].
