@@ -724,3 +724,12 @@ A: Generating novel drugs from scratch, rather than by modifying existing ones.
 
 Q: What does HSV-1 stand for?
 A: Herpes simplex virus type 1.
+
+---
+
+T: genioplasty
+D: plastic surgery of the chin.
+
+---
+
+C: Synonyms: [genioplasty], [mentoplasty].
