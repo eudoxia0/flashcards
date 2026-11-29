@@ -951,3 +951,7 @@ D: an elevator on a slope.
 
 T: funicular
 D: an cable railway on a slope, with two cars that counterweight each other.
+
+---
+
+C: The mountain range separating [Spain] and [France] is [the Pyrenees].
