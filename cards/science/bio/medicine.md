@@ -733,3 +733,8 @@ D: plastic surgery of the chin.
 ---
 
 C: Synonyms: [genioplasty], [mentoplasty].
+
+---
+
+T: mandibular advancement surgery
+D: surgery to move the jaw forward.
