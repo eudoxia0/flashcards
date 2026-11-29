@@ -738,3 +738,8 @@ C: Synonyms: [genioplasty], [mentoplasty].
 
 T: mandibular advancement surgery
 D: surgery to move the jaw forward.
+
+---
+
+T: orthognathic surgery
+D: jaw surgery.
