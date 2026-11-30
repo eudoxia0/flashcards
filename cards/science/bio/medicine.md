@@ -237,11 +237,11 @@ C: The adult human body has around [40 trillion] cells.
 
 ---
 
-C: Rectal temperature is [$0.4$] $\celsius$ higher than [oral] temperature.
+C: [Oral] temperature is [$0.4$] $\celsius$ below rectal temperature.
 
 ---
 
-C: Rectal temperature is [$0.8$] $\celsius$ higher than [axillary] temperature.
+C: [Axillary] temperature is [$0.8$] $\celsius$ below rectal temperature.
 
 ---
 
