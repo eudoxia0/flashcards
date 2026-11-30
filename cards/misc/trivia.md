@@ -557,7 +557,8 @@ A: An XML file for EPUB metadata
 
 ---
 
-C: An EPUB file is a [zip] archive.
+Q: An EPUB file is an archive. What kind of format?
+A: Zip.
 
 ---
 
