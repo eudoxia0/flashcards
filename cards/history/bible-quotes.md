@@ -204,3 +204,9 @@ A: Let them alone: they be blind leaders of the blind. And if the blind lead the
 C: If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.
 
 — [James] [1]:[5]
+
+---
+
+C: All of man's works are without substance, and of none endurance. All of man's wisdom is but folly and grief.
+
+--- [The Geneva Bible]
