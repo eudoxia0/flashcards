@@ -143,3 +143,9 @@ Character: [°]
 C: Keybinding: [⌥ 2]
 
 Character: [™]
+
+---
+
+C: Keybinding: [⌥ ⇧ 9]
+
+Character: [·]
