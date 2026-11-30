@@ -137,3 +137,9 @@ Character: [delete word left of cursor]
 C: Keybinding: [⌥ ⇧ 8]
 
 Character: [°]
+
+---
+
+C: Keybinding: [⌥ 2]
+
+Character: [™]
