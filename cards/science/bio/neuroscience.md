@@ -28,6 +28,42 @@ C: Speech is [produced] in [Broca's] area.
 
 ---
 
+Q: What does speech production look like in Broca's aphasia?
+A: Speech is non-fluent, telegraphic, effortful, but grammatical.
+
+---
+
+Q: What does speech comprehension look like in Broca's aphasia?
+A: Intact comprehension.
+
+---
+
+C: Broca's aphasia is also called [expressive aphasia].
+
+---
+
+C: Expressive aphasia is also called [Broca's aphasia].
+
+---
+
+Q: What does speech production look like in Wernicke aphasia?
+A: Fluent, ungrammatical speech.
+
+---
+
+Q: What does language comprehension look like in Wernicke aphasia?
+A: Impaired comprehension.
+
+---
+
+C: Wernicke aphasia is also called [receptive aphasia].
+
+---
+
+C: Receptive aphasia is also called [Wernicke aphasia].
+
+---
+
 C: The hallmark symptom of [conduction] aphasia is an inability to [repeat] words.
 
 ---
