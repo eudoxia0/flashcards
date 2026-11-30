@@ -585,6 +585,11 @@ A: Virtue, not material things, are the only true possesions.
 
 ---
 
+Q: When Bias of Priene said, "all that is mine I carry with me", he means that virtue and knowledge are the only true possesions. Why?
+A: Because they can't be taken away.
+
+---
+
 Q: Who attributed the saying "all that is mine I carry with me" to Bias of Priene?
 A: Cicero.
 
