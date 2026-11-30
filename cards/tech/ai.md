@@ -34,3 +34,8 @@ D: an approach to AI alignment where the AI is aligned, not to a value system, b
 
 T: machine hermeneutics.
 D: the study of AI discoveries and inventions.
+
+---
+
+Q: What does HHH stand for?
+A: Helpful, Honest, and Harmless.
