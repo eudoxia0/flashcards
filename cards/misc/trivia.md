@@ -553,7 +553,11 @@ D: Stanisław Lem's term for the theory of search engines.
 ---
 
 Q: What is an `.opf` file?
-A: An XML file that stores metadata mostly for EPUB books.
+A: An XML file for EPUB metadata
+
+---
+
+C: An EPUB file is a [zip] archive.
 
 ---
 
