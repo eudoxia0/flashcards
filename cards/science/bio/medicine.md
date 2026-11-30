@@ -660,6 +660,10 @@ D: a type of large leukocyte that ingests pathogens and debris.
 
 ---
 
+C: A macrophage is a type of [leukocyte].
+
+---
+
 Q: Cardiovascular death is more common in the morning. Why?
 A: Cortisol and adrenaline rise after waking.
 
