@@ -4348,22 +4348,6 @@ A: Luigi Bazzani
 
 Q: Title?
 
-![](<@/art/images/Luigi Russolo—Dynamism of a Car.jpg>)
-
-A: Dynamism of a Car
-
----
-
-Q: Artist?
-
-![](<@/art/images/Luigi Russolo—Dynamism of a Car.jpg>)
-
-A: Luigi Russolo
-
----
-
-Q: Title?
-
 ![](<@/art/images/Luigi Russolo—La Rivolta.jpg>)
 
 A: La Rivolta
@@ -5621,22 +5605,6 @@ A: Umberto Boccioni
 Q: Artist?
 
 ![](<@/art/images/Umberto Boccioni—Dynamism of a Man's Head (skip).jpg>)
-
-A: Umberto Boccioni
-
----
-
-Q: Title?
-
-![](<@/art/images/Umberto Boccioni—The City Rises.jpg>)
-
-A: The City Rises
-
----
-
-Q: Artist?
-
-![](<@/art/images/Umberto Boccioni—The City Rises.jpg>)
 
 A: Umberto Boccioni
 
