@@ -131,3 +131,9 @@ Character: [go to end of document]
 C: Keybinding: [⌥ Backspace]
 
 Character: [delete word left of cursor]
+
+---
+
+C: Keybinding: [⌥ ⇧ 8]
+
+Character: [°]
