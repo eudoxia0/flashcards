@@ -68,6 +68,16 @@ C: The hallmark symptom of [conduction] aphasia is an inability to [repeat] word
 
 ---
 
+Q: What does speech production look like in global aphasia?
+A: Non-fluent, ungrammatical speech.
+
+---
+
+Q: What does language comprehension look like in global aphasia?
+A: Impaired comprehension.
+
+---
+
 Q: What are the two types of cell in the nervous system?
 A: Neurons and glia.
 
