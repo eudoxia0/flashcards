@@ -28,8 +28,13 @@ C: Speech is [produced] in [Broca's] area.
 
 ---
 
-Q: What does speech production look like in Broca's aphasia?
-A: Speech is non-fluent, telegraphic, effortful, but grammatical.
+Q: What does fluency look like in Broca's aphasia?
+A: Speech is non-fluent.
+
+---
+
+Q: What does grammaticality look like in Broca's aphasia?
+A: Speech is grammatical.
 
 ---
 
@@ -46,8 +51,13 @@ C: Expressive aphasia is also called [Broca's aphasia].
 
 ---
 
-Q: What does speech production look like in Wernicke aphasia?
-A: Fluent, ungrammatical speech.
+Q: What does fluency look like in Wernicke aphasia?
+A: Speech is fluent.
+
+---
+
+Q: What does grammaticality look like in Wernicke aphasia?
+A: Speech is ungrammatical.
 
 ---
 
