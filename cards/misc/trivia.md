@@ -1013,7 +1013,7 @@ C: Codepoint: [10]
 
 Character: [line feed]
 
-C escape sequence: [`\\n`]
+C escape sequence: [`\n`]
 
 ---
 
@@ -1021,7 +1021,7 @@ C: Codepoint: [13]
 
 Character: [carriage return]
 
-C escape sequence: [`\\r`]
+C escape sequence: [`\r`]
 
 ---
 
@@ -1029,7 +1029,7 @@ C: Codepoint: [27]
 
 Character: [escape]
 
-C escape sequence: [`\\e`]
+C escape sequence: [`\e`]
 
 ---
 
