@@ -81,3 +81,8 @@ C: Sputnik 1 was launched on the [4th] of [October], [1957].
 ---
 
 C: Yuri Gagarin's flight took place on [12th] of [April], [1961].
+
+---
+
+Q: What does ECLSS stand for?
+A: Environmental Control and Life Support System.
