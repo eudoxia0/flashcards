@@ -969,3 +969,7 @@ C: The mountain range separating [Spain] and [France] is [the Pyrenees].
 ---
 
 C: The mountain ranges down the length of Italy are called the [Apennines].
+
+---
+
+C: The first version of the ASCII standard was published in the year [1963].
