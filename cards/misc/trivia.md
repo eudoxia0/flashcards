@@ -977,7 +977,7 @@ C: The first version of the ASCII standard was published in the year [1963].
 ---
 
 Q: How many characters does ASCII support?
-A: 128.
+A: 128
 
 ---
 
@@ -1013,7 +1013,7 @@ C: Codepoint: [10]
 
 Character: [line feed]
 
-C escape sequence: [\\n]
+C escape sequence: [`\\n`]
 
 ---
 
@@ -1021,7 +1021,7 @@ C: Codepoint: [13]
 
 Character: [carriage return]
 
-C escape sequence: [\\r]
+C escape sequence: [`\\r`]
 
 ---
 
@@ -1029,7 +1029,7 @@ C: Codepoint: [27]
 
 Character: [escape]
 
-C escape sequence: [\\e]
+C escape sequence: [`\\e`]
 
 ---
 
@@ -1041,4 +1041,4 @@ Character: [space]
 
 C: Codepoint: [97]
 
-Character: [a]
+Character: [`a`]
