@@ -976,6 +976,11 @@ C: The first version of the ASCII standard was published in the year [1963].
 
 ---
 
+Q: How many characters does ASCII support?
+A: 128.
+
+---
+
 Q: What does EDI stand for?
 A: Electronic Data Interchange.
 
