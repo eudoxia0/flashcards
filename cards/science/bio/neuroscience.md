@@ -78,8 +78,13 @@ C: The hallmark symptom of [conduction] aphasia is an inability to [repeat] word
 
 ---
 
-Q: What does speech production look like in global aphasia?
-A: Non-fluent, ungrammatical speech.
+Q: What does fluency look like in global aphasia?
+A: Speech is non-fluent.
+
+---
+
+Q: What does grammaticality look like in global aphasia?
+A: Speech is ungrammatical.
 
 ---
 
