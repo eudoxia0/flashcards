@@ -53,3 +53,8 @@ A: Elliptic-curve cryptography.
 
 Q: What does the "KEM" in ML-KEM stand for?
 A: Key encapsulation mechanism.
+
+---
+
+Q: What does the "SHA" in SHA-256 stand for?
+A: Secure Hash Algorithm.
