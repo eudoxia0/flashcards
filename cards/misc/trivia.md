@@ -981,7 +981,7 @@ A: Electronic Data Interchange.
 
 ---
 
-Q: Unicode 1.0 was released in the year [1991].
+C: Unicode 1.0 was released in the year [1991].
 
 ---
 
