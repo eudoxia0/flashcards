@@ -1042,3 +1042,8 @@ Character: [space]
 C: Codepoint: [97]
 
 Character: [`a`]
+
+---
+
+Q: What is the gaokao?
+A: China's national college entrance exam.
