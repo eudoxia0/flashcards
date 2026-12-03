@@ -656,7 +656,7 @@ C: Leukocytes are also called [white blood cells].
 ---
 
 T: macrophage
-D: a type of large leukocyte that ingests pathogens and debris.
+D: a cell that ingests pathogens and debris.
 
 ---
 
