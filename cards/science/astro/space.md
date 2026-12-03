@@ -89,11 +89,11 @@ A: Environmental Control and Life Support System.
 
 ---
 
-Q: The first telecom satellite was launched in the year [1962].
+C: The first telecom satellite was launched in the year [1962].
 
 ---
 
-Q: The first telecom satellite was called [Telstar 1].
+C: The first telecom satellite was called [Telstar 1].
 
 ---
 
