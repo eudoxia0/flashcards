@@ -41,8 +41,8 @@ A: Edwards curve.
 
 ---
 
-Q: What does ML-DSA stand for?
-A: Module-Lattice-Based Digital Signature Algorithm.
+Q: What does the "ML" in ML-DSA stand for?
+A: Module lattice-based.
 
 ---
 
@@ -51,5 +51,5 @@ A: Elliptic-curve cryptography.
 
 ---
 
-Q: What does ML-KEM stand for?
-A: Module-Lattice-Based Key-Encapsulation Mechanism.
+Q: What does the "KEM" in ML-KEM stand for?
+A: Key encapsulation mechanism.
