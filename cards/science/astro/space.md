@@ -94,3 +94,8 @@ Q: The first telecom satellite was launched in the year [1962].
 ---
 
 Q: The first telecom satellite was called [Telstar 1].
+
+---
+
+Q: What does AKM stand for?
+A: Apogee kick motor.
