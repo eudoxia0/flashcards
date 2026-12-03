@@ -49,3 +49,7 @@ A: Superhuman AI researcher.
 
 Q: What does TED-AI stand for?
 A: Top expert-dominating AI.
+
+---
+
+C: ChatGPT was released on the [30th] of [November], [2022].
