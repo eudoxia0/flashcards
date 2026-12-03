@@ -44,3 +44,8 @@ A: Helpful, Honest, and Harmless.
 
 Q: What does SAR stand for?
 A: Superhuman AI researcher.
+
+---
+
+Q: What does TED-AI stand for?
+A: Top expert-dominating AI.
