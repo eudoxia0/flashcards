@@ -99,3 +99,8 @@ Q: The first telecom satellite was called [Telstar 1].
 
 Q: What does AKM stand for?
 A: Apogee kick motor.
+
+---
+
+Q: What is the purpose of an AKM?
+A: Circularize a satellite's orbit after launch.
