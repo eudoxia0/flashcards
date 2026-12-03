@@ -53,3 +53,16 @@ A: Top expert-dominating AI.
 ---
 
 C: ChatGPT was released on the [30th] of [November], [2022].
+
+---
+
+C: Claude 1 was released in [March] of [2023].
+
+---
+
+C: Claude 2 was released in [July] of [2023].
+
+---
+
+Q: First Claude model generally available?
+A: Claude 2.
