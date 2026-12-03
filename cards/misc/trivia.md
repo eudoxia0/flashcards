@@ -1001,3 +1001,8 @@ A: A property of Unicode whereby multiple CJK characters are mapped onto the sam
 ---
 
 C: USB 1.0 was released in the year [1996].
+
+---
+
+Q: What does ANSI stand for?
+A: American National Standards Institute.
