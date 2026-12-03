@@ -978,3 +978,7 @@ C: The first version of the ASCII standard was published in the year [1963].
 
 Q: What does EDI stand for?
 A: Electronic Data Interchange.
+
+---
+
+Q: Unicode 1.0 was released in the year [1991].
