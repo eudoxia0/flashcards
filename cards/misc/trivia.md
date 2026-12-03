@@ -981,6 +981,11 @@ A: 128.
 
 ---
 
+Q: How many bits to store an ASCII character?
+A: Seven.
+
+---
+
 Q: What does EDI stand for?
 A: Electronic Data Interchange.
 
