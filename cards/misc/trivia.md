@@ -1047,3 +1047,13 @@ Character: [`a`]
 
 Q: What is the gaokao?
 A: China's national college entrance exam.
+
+---
+
+Q: How do Unix systems represent newlines?
+A: A single LF character.
+
+---
+
+Q: How does Windows represent newlines?
+A: Two characters: CR, LF.
