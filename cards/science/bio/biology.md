@@ -73,20 +73,6 @@ A: $$ \approx 2 ~\micron $$
 
 ---
 
-Q: _E. coli_, approximate volume.
-A: $$ \approx 1 ~\micron^3 $$
-
----
-
-C: An _E. coli_ bacterium is shaped like a [spherocylinder].
-
----
-
-T: spherocylinder
-D: A cylinder capped with a hemisphere at both ends.
-
----
-
 T: haploid cell
 D: A cell that has one copy of each chromosome.
 

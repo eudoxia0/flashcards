@@ -1212,14 +1212,6 @@ A: Sergey Sazonov
 
 Q: Name?
 
-![](<images/Sophus Lie.jpg>)
-
-A: Sophus Lie
-
----
-
-Q: Name?
-
 ![](<images/Srinivasa Ramanujan.jpg>)
 
 A: Srinivasa Ramanujan

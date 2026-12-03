@@ -116,22 +116,6 @@ A: Adrian Smith
 
 Q: Name?
 
-![](<@/architecture/images/Adrian Smith—Jin Mao Tower.jpg>)
-
-A: Jin Mao Tower
-
----
-
-Q: Architect?
-
-![](<@/architecture/images/Adrian Smith—Jin Mao Tower.jpg>)
-
-A: Adrian Smith
-
----
-
-Q: Name?
-
 ![](<@/architecture/images/César Pelli—Abeno Harukas.jpg>)
 
 A: Abeno Harukas
