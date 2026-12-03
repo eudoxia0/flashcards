@@ -86,3 +86,11 @@ C: Yuri Gagarin's flight took place on [12th] of [April], [1961].
 
 Q: What does ECLSS stand for?
 A: Environmental Control and Life Support System.
+
+---
+
+Q: The first telecom satellite was launched in the year [1962].
+
+---
+
+Q: The first telecom satellite was called [Telstar 1].
