@@ -997,3 +997,7 @@ C: Unicode 1.0 was released in the year [1991].
 
 Q: What is Han unification?
 A: A property of Unicode whereby multiple CJK characters are mapped onto the same codepoint.
+
+---
+
+C: USB 1.0 was released in the year [1996].
