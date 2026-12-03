@@ -39,3 +39,8 @@ D: the study of AI discoveries and inventions.
 
 Q: What does HHH stand for?
 A: Helpful, Honest, and Harmless.
+
+---
+
+Q: What does SAR stand for?
+A: Superhuman AI researcher.
