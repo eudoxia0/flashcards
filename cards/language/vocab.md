@@ -819,3 +819,8 @@ D: the seasonal movement of livestock between fixed pastures.
 
 T: apophatic
 D: describing something by listing what it is not, what it lacks.
+
+---
+
+Q: mukokuseki
+A: Characters depicted without a concrete ethnicity.
