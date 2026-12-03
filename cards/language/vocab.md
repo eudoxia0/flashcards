@@ -824,3 +824,8 @@ D: describing something by listing what it is not, what it lacks.
 
 Q: mukokuseki
 A: Characters depicted without a concrete ethnicity.
+
+---
+
+Q: corniche
+A: A road on the side of a hill, where the ground slopes down on one side and up on the other.
