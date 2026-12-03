@@ -31,5 +31,5 @@ C: When leaving home on a sunny day, remember to bring [sunglasses].
 
 ---
 
-Q: App to burn USB drives on macOS.
+Q: App to flash USB drives on macOS.
 A: balenaEtcher.
