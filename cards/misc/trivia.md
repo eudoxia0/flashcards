@@ -973,3 +973,8 @@ C: The mountain ranges down the length of Italy are called the [Apennines].
 ---
 
 C: The first version of the ASCII standard was published in the year [1963].
+
+---
+
+Q: What does EDI stand for?
+A: Electronic Data Interchange.
