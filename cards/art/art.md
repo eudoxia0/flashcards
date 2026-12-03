@@ -124,6 +124,22 @@ A: Allan Ramsay
 
 Q: Title?
 
+![](<@/art/images/Anthony van Dyck—Charles I in Three Positions.webp>)
+
+A: Charles I in Three Positions
+
+---
+
+Q: Artist?
+
+![](<@/art/images/Anthony van Dyck—Charles I in Three Positions.webp>)
+
+A: Anthony van Dyck
+
+---
+
+Q: Title?
+
 ![](<@/art/images/Antonio Canova—Mars and Venus.jpg>)
 
 A: Mars and Venus
