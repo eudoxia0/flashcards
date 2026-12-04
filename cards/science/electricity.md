@@ -42,6 +42,10 @@ A: The force vector a $1\,\mathrm{C}$ particle would experience would experience
 
 ---
 
+C: The electric field is a function from [coordinates in space] to [force vectors].
+
+---
+
 Q: What does the electric field around a positive charge look like?
 A: The vectors all point away, with magnitude decreasing with distance.
 
