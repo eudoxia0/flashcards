@@ -32,8 +32,13 @@ A: The proportionality constant of the electric force.
 
 ---
 
-Q: What is the electric field?
-A: A vector field of the force vector that a $1C$ particle would experience at a given coordinate.
+Q: Is the electric field a scalar field or a vector field?
+A: A vector field.
+
+---
+
+Q: Let $P$ be a point in space. What is the value of the electric field at $P$?
+A: The force vector a $1\,\mathrm{C}$ particle would experience would experience at $P$.
 
 ---
 
