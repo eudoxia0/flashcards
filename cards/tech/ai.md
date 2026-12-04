@@ -76,3 +76,8 @@ A: Epoch Capabilities Index.
 
 Q: What does AECI stand for?
 A: Anthropic's Epoch Capabilities Index.
+
+---
+
+Q: What does RMI stand for?
+A: Runaway machine intelligence.
