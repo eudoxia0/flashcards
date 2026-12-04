@@ -66,3 +66,8 @@ C: Claude 2 was released in [July] of [2023].
 
 Q: First Claude model generally available?
 A: Claude 2.
+
+---
+
+Q: What does ECI stand for?
+A: Epoch Capabilities Index.
