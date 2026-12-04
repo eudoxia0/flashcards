@@ -71,3 +71,8 @@ A: Claude 2.
 
 Q: What does ECI stand for?
 A: Epoch Capabilities Index.
+
+---
+
+Q: What does AECI stand for?
+A: Anthropic's Epoch Capabilities Index.
