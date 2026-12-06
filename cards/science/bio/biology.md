@@ -209,4 +209,9 @@ D: one of the units that make up the compound eyes of insects.
 ---
 
 T: avirulence hypothesis
-D: the idea that pathogens should evolve to be less lethal over time, because excessive lethality compromises reproduction.
+D: the idea that pathogens evolve to be less lethal over time.
+
+---
+
+Q: What's the argument for the avirulence hypothesis?
+A: Excessive lethality compromises reproduction.
