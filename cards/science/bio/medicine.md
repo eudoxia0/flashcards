@@ -79,7 +79,7 @@ D: A clot that travels through circulation, becomes lodged in a blood vessel, an
 ---
 
 T: thrombus
-D: A blood clot that forms _in situ_ and impedes blood flow.
+D: a blood clot that forms _in situ_ and impedes blood flow.
 
 ---
 
