@@ -17,33 +17,31 @@ A: $\frac{1}{72}$ of an inch.
 
 ---
 
-C: A mile is [1.6] kilometers.
+C: 1 mi = [1.6] km
 
 ---
 
-C: A kilometer is [0.6] miles.
+C: 1 km = [0.6] mi
 
 ---
 
-C: A meter is [3.2] feet.
+C: 1 m = [3.2] ft
 
 ---
 
-C: A foot is [30.4] centimeters.
+C: 1 ft = [30.4] cm
 
 ---
 
-C: An inch is [2.54] centimeters.
+C: 1 in = [2.54] cm
 
 ---
 
-C: A pound is [0.45] kilograms.
+C: 1 kg = [2.2] lbs
 
 ---
 
-C: A kilogram is [2.2] pounds.
-
----
+C: 1 lbs = [0.45] kg
 
 C: Mach 1 = [340] m/s
 
