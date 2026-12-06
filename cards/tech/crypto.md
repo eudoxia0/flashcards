@@ -32,7 +32,7 @@ C: Hash functions based on the [Merkle–Damgård] construction are susceptible 
 ---
 
 Q: What does DSA stand for?
-A: Digital Signature Algorithm
+A: Digital Signature Algorithm.
 
 ---
 
