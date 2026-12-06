@@ -1050,10 +1050,8 @@ A: China's national college entrance exam.
 
 ---
 
-Q: How do Unix systems represent newlines?
-A: A single LF character.
+C: Unix systems represent newlines using a single [LF] character.
 
 ---
 
-Q: How does Windows represent newlines?
-A: Two characters: CR, LF.
+C: Windows reprensets newlines using two characters: [CRLF].
