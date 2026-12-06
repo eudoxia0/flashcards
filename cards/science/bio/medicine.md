@@ -113,31 +113,31 @@ Definition: [at bedtime.]
 
 C: Abbreviation: [bid]
 
-Definition: [Twice daily.]
+Definition: [twice daily.]
 
 ---
 
 C: Abbreviation: [tid]
 
-Definition: [Three times daily.]
+Definition: [three times daily.]
 
 ---
 
 C: Abbreviation: [qid]
 
-Definition: [Four times daily.]
+Definition: [four times daily.]
 
 ---
 
 C: Abbreviation: [qPM]
 
-Definition: [Every evening.]
+Definition: [every evening.]
 
 ---
 
 C: Abbreviation: [prn]
 
-Definition: [As needed.]
+Definition: [as needed.]
 
 ---
 
