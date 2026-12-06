@@ -101,7 +101,7 @@ Definition: [once daily.]
 
 C: Abbreviation: [qAM]
 
-Definition: [Every morning.]
+Definition: [every morning.]
 
 ---
 
