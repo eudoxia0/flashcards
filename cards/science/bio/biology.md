@@ -103,12 +103,12 @@ C: Humans are made of about [60]% water.
 ---
 
 T: anabolism
-D: The metabolic processes that construct large biomolecules from smaller units.
+D: the metabolic processes that construct large biomolecules from smaller units.
 
 ---
 
 T: catabolism
-D: The metabolic processes that break down large molecules, either to provide energy or feedstock.
+D: the metabolic processes that break down large molecules, either to provide energy or feedstock.
 
 ---
 

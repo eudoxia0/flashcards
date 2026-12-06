@@ -107,7 +107,7 @@ Definition: [every morning.]
 
 C: Abbreviation: [qHS]
 
-Definition: [At bedtime.]
+Definition: [at bedtime.]
 
 ---
 
