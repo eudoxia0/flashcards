@@ -65,8 +65,7 @@ A: $1,852 \meter$
 
 ---
 
-Q: $1~\text{kn} = \ldots ~\text{m}/\text{s}$
-A: $1~\text{kn} = 0.5 ~\text{m}/\text{s}$
+C: 1kn = [0.5] m/s
 
 ---
 
