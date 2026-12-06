@@ -14,3 +14,8 @@ A: Typography.
 
 Q: What is the standard definition of $1 \text{pt}$?
 A: $\frac{1}{72}$ of an inch.
+
+---
+
+Q: Where do the Celsius and Fahrenheit scales meet?
+A: -40 degrees.
