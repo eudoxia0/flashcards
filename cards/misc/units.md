@@ -2,6 +2,21 @@
 name = "Units"
 ---
 
+Q: Points are a unit of what?
+A: Length.
+
+---
+
+Q: What field uses points as a unit of measure?
+A: Typography.
+
+---
+
+Q: What is the standard definition of $1 \text{pt}$?
+A: $\frac{1}{72}$ of an inch.
+
+---
+
 C: A mile is [1.6] kilometers.
 
 ---
@@ -30,48 +45,23 @@ C: A kilogram is [2.2] pounds.
 
 ---
 
-Q: Points are a unit of what?
-A: Length.
+C: Mach 1 = [340] m/s
 
 ---
 
-Q: What field uses points as a unit of measure?
-A: Typography.
+C: Mach 1 = [1,200] km/h
 
 ---
 
-Q: What is the standard definition of $1 \text{pt}$?
-A: $\frac{1}{72}$ of an inch.
+C: 1 kn = [1] nmi/h
 
 ---
 
-Q: Mach 1 in km/h.
-A: $1,200$ km/h.
+C: 1 nmi = [1,852] m
 
 ---
 
-Q: Mach 1 in m/s.
-A: $340$ m/s.
-
----
-
-Q: $1~\text{kn} = \ldots ~\text{nmi}/\text{h}$
-A: $1~\text{kn} = 1 ~\text{nmi}/\text{h}$
-
----
-
-Q: One nautical mile in meters.
-A: $1,852 \meter$
-
----
-
-C: 1kn = [0.5] m/s
-
----
-
-
-Q: $1~\text{nmi} = \ldots ~\text{m}$
-A: $1~\text{nmi} = 1,852 ~\text{m}$
+C: 1 kn = [0.5] m/s
 
 ---
 
