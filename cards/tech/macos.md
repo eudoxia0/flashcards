@@ -18,6 +18,30 @@ Action: [zoom to fit.]
 
 ---
 
+C: Application: Preview
+
+Keybinding: [⌘ 1]
+
+Action: [continuous scrolling.]
+
+---
+
+C: Application: Preview
+
+Keybinding: [⌘ 2]
+
+Action: [single page.]
+
+---
+
+C: Application: Preview
+
+Keybinding: [⌘ 3]
+
+Action: [two pages.]
+
+---
+
 C: Application: Finder
 
 Keybinding: [⌘ ⇧ .]
