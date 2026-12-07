@@ -517,11 +517,11 @@ C: Vitamin [B7] is also known as [biotin].
 
 ---
 
-C: [Thiamine deficiency] is also known as [beriberi].
+C: [Thiamine] deficiency is also known as [beriberi].
 
 ---
 
-C: [Vitamin B3 deficiency] is also known as [pellagra].
+C: Vitamin [B3] deficiency is also known as [pellagra].
 
 ---
 
