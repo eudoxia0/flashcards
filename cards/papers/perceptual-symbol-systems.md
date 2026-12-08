@@ -73,7 +73,7 @@ C: Perceptual states arise in [sensory-motor] areas of the brain.
 ---
 
 Q: Barsalou describes amodal symbols as "arbitrary". Why?
-A: Just as the word "chair" has no structural relation to a physical chair, cognitivist symbols have no structural relation to the perceptual state of a chair.
+A: Just as the word "chair" has no structural relation to a physical chair, amodal symbols have no structural relation to the perceptual state of a chair.
 
 ---
 
