@@ -135,3 +135,17 @@ A: $O$ is a member of $C$ $\iff$ the simulator for $C$ produces a satisfactory s
 
 Q: Why should be believe that different individuals learn similar simulators?
 A: Two humans share: cognitive architecture, external world, cultural institutions.
+
+---
+
+T: cognitive impenetrability
+A: the idea that cognition does not affect perception.
+
+---
+
+C: The idea of cognitive impenetrability is from [Jerry Fodor].
+
+---
+
+Q: Perceptual symbols are difficult to reconcile with the notion of cognitive impenetrability. Why?
+A: Perceptual symbols rely on perceptual areas of the brain being penetrable by higher cognition.
