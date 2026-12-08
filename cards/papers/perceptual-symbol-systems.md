@@ -117,3 +117,16 @@ A: No, because most of a perceptual symbol is unconscious.
 
 Q: Barsalou describes perceptual symbols as "dynamic" rather than "discrete". Why?
 A: Perceptual symbols may mutate over time.
+
+---
+ 
+C: According to Barsalou, the primary goal of human learning is to build [simulators].
+
+---
+
+C: In this theory, a "concept" is equivalent to a [simulator].
+
+---
+
+Q: According to Barsalou, how do we recognize a perceived object as belonging to a category?
+A: If the simulator for a category can produce a simulation of the object, the object belongs to the category.
