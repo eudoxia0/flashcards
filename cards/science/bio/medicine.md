@@ -655,8 +655,8 @@ C: Leukocytes are also called [white blood cells].
 
 ---
 
-T: macrophage
-D: a cell that ingests pathogens and debris.
+Q: What is the function of a macrophage?
+A: Ingest pathogens and debris.
 
 ---
 
