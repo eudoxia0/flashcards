@@ -65,3 +65,7 @@ A: Metalist theories are perceptual. Cognitivist theories are non-perceptual.
 
 Q: Why is cognitivism focused on amodal representations?
 A: Developments in logic and computer science provided powerful formalisms that were purely symbolic.
+
+---
+
+C: Perceptual states arise in [sensory-motor areas].
