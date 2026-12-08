@@ -79,3 +79,12 @@ A: Just as the word "chair" has no structural relation to a physical chair, amod
 
 Q: Barsalou describes connectionist representations as "arbitrary". Why?
 A: Neural networks are initialized randomly. The learned map from input to internal representation is arbitrary and different for each initialization.
+
+---
+
+Q: List the shortcomings of amodal symbols.
+A:
+- **Representation:** can't readily represent spatial knowledge.
+- **Encoding:** how do percepts map to amodal symbols?
+- **Grounding:** how do amodal symbols map to the world?
+- **Simulation:** if amodal symbols are manipulated to envision a future event, how do we interpret the result?
