@@ -59,7 +59,7 @@ D: the view that internal mental states are valid subjects of scientific inquiry
 ---
 
 Q: Compare the role of perception in mentalism and cognitivism.
-A: In the former, mentalist theories are perceptual. In the latter, they are non-perceptual.
+A: Metalist theories are perceptual. Cognitivist theories are non-perceptual.
 
 ---
 
