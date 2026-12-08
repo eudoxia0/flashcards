@@ -26,3 +26,8 @@ C: Barsalou uses the word [amodal] for the idea that [mental representations are
 
 T: perceptual symbol
 D: a subset of some percept that has been stored in long-term memory.
+
+---
+
+T: amodal symbol system
+D: a symbol system that is symbolic and non-perceptual.
