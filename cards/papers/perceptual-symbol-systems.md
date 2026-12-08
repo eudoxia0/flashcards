@@ -45,4 +45,8 @@ C: Once a [perceptual state] arises, a subset of it is extracted via [selective 
 
 ---
 
-C: Perceptual symbols are called [modal] because [they are represented in the same systems as the perceptual states that produced them].
+C: Perceptual symbols are [modal] because [they are represented in the same systems as the perceptual states that produced them].
+
+---
+
+C: Perceptual symbols are [analogical] because [their structure corresponds to that of the perceptual state that produced it].
