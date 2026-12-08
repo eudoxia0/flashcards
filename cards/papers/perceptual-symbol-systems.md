@@ -149,3 +149,13 @@ C: The idea of cognitive impenetrability is from [Jerry Fodor].
 
 Q: Perceptual symbols are difficult to reconcile with the notion of cognitive impenetrability. Why?
 A: Perceptual symbols rely on perceptual areas of the brain being penetrable by higher cognition.
+
+---
+
+Q: The distinction between perceptual memory / cognitive memory only makes sense within the paradigm of amodal symbols. Why?
+A: In a perceptual symbol system, perceptual memory is the only kind of memory.
+
+---
+
+T: Müller-Lyer illusion
+D: the optical illusion where two lines of equal length look different because of fins on their ends.
