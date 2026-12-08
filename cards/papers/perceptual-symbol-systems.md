@@ -66,5 +66,10 @@ C: The antonym of mentalism is [behaviourism].
 
 ---
 
-Q: What's the difference between mentalism before the 20th century vs. after the cognitive revolution?
-A: In the former, mentalist theories were perceptual. In the latter, they were non-perceptual.
+Q: What's the difference between mentalism and cognitivism?
+A: In the former, mentalist theories are perceptual. In the latter, they are non-perceptual.
+
+---
+
+Q: Why is cognitivism focused on amodal representations?
+A: Developments in logic and computer science provided powerful formalisms that were purely symbolic.
