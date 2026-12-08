@@ -139,7 +139,7 @@ A: Two humans share: cognitive architecture, external world, cultural institutio
 ---
 
 T: cognitive impenetrability
-A: the idea that cognition does not affect perception.
+D: the idea that cognition does not affect perception.
 
 ---
 
