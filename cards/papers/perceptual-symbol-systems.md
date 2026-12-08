@@ -10,13 +10,21 @@ Year: [1999]
 
 ---
 
-Q: Define: recording system.
-A: A system that stores uninterpreted, attenuated copies of perceptual input.
+T: recording system
+D: a system that stores uninterpreted, attenuated copies of perceptual input.
 
 ---
 
-Q: Define: interpretive system.
-A: A system that parses perceptual input into a structured form.
+T: conceptual system
+D: a system that parses perceptual input into a structured form.
+
+---
+
+C: A recording system is the opposite of a [conceptual] system.
+
+---
+
+C: A conceptual system is the opposite of a [recording] system.
 
 ---
 
