@@ -69,3 +69,7 @@ A: Developments in logic and computer science provided powerful formalisms that 
 ---
 
 C: Perceptual states arise in [sensory-motor areas].
+
+---
+
+C: Cognitivist symbols are [amodal] because [their structure bears no correspondence to the perceptual states that produced them].
