@@ -112,3 +112,8 @@ A: A _type_ is a class. A _token_ in an instance of a class.
 
 Q: Is aphantasia evidence against the theory? Why?
 A: No, because most of a perceptual symbol is unconscious.
+
+---
+
+Q: Barsalou describes perceptual symbols as "dynamic" rather than "discrete". Why?
+A: Perceptual symbols may mutate over time.
