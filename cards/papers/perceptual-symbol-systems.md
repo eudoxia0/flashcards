@@ -128,5 +128,5 @@ C: In this theory, a "concept" is equivalent to a [simulator].
 
 ---
 
-Q: According to Barsalou, how do we recognize a perceived object as belonging to a category?
-A: If the simulator for a category can produce a simulation of the object, the object belongs to the category.
+Q: According to Barsalou, how do we recognize a perceived object $O$ as belonging to a category $C$?
+A: $O$ is a member of $C$ $\iff$ the simulator for $C$ produces a satisfactory simulation of _O_.
