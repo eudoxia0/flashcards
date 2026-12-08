@@ -31,3 +31,14 @@ D: a subset of some percept that has been stored in long-term memory.
 
 T: amodal symbol system
 D: a symbol system that is symbolic and non-perceptual.
+
+---
+
+C: A perceptual state can contain two components:
+
+- [An unconscious neural representation]
+- [An optional conscious experience]
+
+---
+
+C: Once a [perceptual state] arises, a subset of it is extracted via [selective attention] and then [stored in long-term memory].
