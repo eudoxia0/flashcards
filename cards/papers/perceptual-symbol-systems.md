@@ -68,7 +68,7 @@ A: Developments in logic and computer science provided powerful formalisms that 
 
 ---
 
-C: Perceptual states arise in [sensory-motor areas].
+C: Perceptual states arise in [sensory-motor] areas of the brain.
 
 ---
 
