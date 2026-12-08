@@ -88,3 +88,8 @@ A:
 - **Encoding:** how do percepts map to amodal symbols?
 - **Grounding:** how do amodal symbols map to the world?
 - **Simulation:** if amodal symbols are manipulated to envision a future event, how do we interpret the result?
+
+---
+
+Q: Barsalou says amodal symbol systems are "too powerful". Why?
+A: Any finding can be explained post-hoc.
