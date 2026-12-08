@@ -42,3 +42,7 @@ C: A perceptual state can contain two components:
 ---
 
 C: Once a [perceptual state] arises, a subset of it is extracted via [selective attention] and then [stored in long-term memory].
+
+---
+
+C: Perceptual symbols are called [modal] because [they are represented in the same systems as the perceptual states that produced them].
