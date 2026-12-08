@@ -94,3 +94,8 @@ A:
 
 Q: Barsalou says amodal symbol systems are "too powerful". Why?
 A: Any finding can be explained post-hoc.
+
+---
+
+Q: Explain the type-token distinction.
+A: A _type_ is a class. A _token_ in an instance of a class.
