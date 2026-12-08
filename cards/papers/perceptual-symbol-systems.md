@@ -63,3 +63,8 @@ C: The antonym of behaviourism is [mentalism].
 ---
 
 C: The antonym of mentalism is [behaviourism].
+
+---
+
+Q: What's the difference between mentalism before the 20th century vs. after the cognitive revolution?
+A: In the former, mentalist theories were perceptual. In the latter, they were non-perceptual.
