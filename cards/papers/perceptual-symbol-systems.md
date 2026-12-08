@@ -84,6 +84,7 @@ A: Neural networks are initialized randomly. The learned map from input to inter
 
 Q: List the shortcomings of amodal symbols.
 A:
+- **Unevidenced:** lack direct evidence from neuroscience.
 - **Representation:** can't readily represent spatial knowledge.
 - **Encoding:** how do percepts map to amodal symbols?
 - **Grounding:** how do amodal symbols map to the world?
