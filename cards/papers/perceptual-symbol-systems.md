@@ -36,8 +36,8 @@ D: a symbol system that is symbolic and non-perceptual.
 
 C: A perceptual state can contain two components:
 
-- [An unconscious neural representation]
-- [An optional conscious experience]
+- [Unconscious neural representation]
+- [(Optional) conscious experience]
 
 ---
 
@@ -58,15 +58,7 @@ D: the view that internal mental states are valid subjects of scientific inquiry
 
 ---
 
-C: The antonym of behaviourism is [mentalism].
-
----
-
-C: The antonym of mentalism is [behaviourism].
-
----
-
-Q: What's the difference between mentalism and cognitivism?
+Q: Compare the role of perception in mentalism and cognitivism.
 A: In the former, mentalist theories are perceptual. In the latter, they are non-perceptual.
 
 ---
