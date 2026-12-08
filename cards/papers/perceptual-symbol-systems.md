@@ -74,3 +74,8 @@ C: Perceptual states arise in [sensory-motor] areas of the brain.
 
 Q: Barsalou describes amodal symbols as "arbitrary". Why?
 A: Just as the word "chair" has no structural relation to a physical chair, cognitivist symbols have no structural relation to the perceptual state of a chair.
+
+---
+
+Q: Barsalou describes connectionist representations as "arbitrary". Why?
+A: Neural networks are initialized randomly. The learned map from input to internal representation is arbitrary and different for each initialization.
