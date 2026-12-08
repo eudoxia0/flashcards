@@ -148,7 +148,7 @@ C: The idea of cognitive impenetrability is from [Jerry Fodor].
 ---
 
 Q: Perceptual symbols are difficult to reconcile with the notion of cognitive impenetrability. Why?
-A: Perceptual symbols rely on perceptual areas of the brain being penetrable by higher cognition.
+A: Perceptual symbols imply that perceptual areas of the brain are controllable by higher cognition.
 
 ---
 
