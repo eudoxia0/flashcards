@@ -1,0 +1,28 @@
+---
+name = 'Perceptual Symbol Systems'
+---
+
+C: Title: Perceptual Symbol Systems
+
+Author: [Lawrence W. Barsalou]
+
+Year: [1999]
+
+---
+
+Q: Define: recording system.
+A: A system that stores uninterpreted, attenuated copies of perceptual input.
+
+---
+
+Q: Define: interpretive system.
+A: A system that parses perceptual input into a structured form.
+
+---
+
+C: Barsalou uses the word [amodal] for the idea that [mental representations are inherently non-perceptual].
+
+---
+
+T: perceptual symbol
+D: a subset of some percept that has been stored in long-term memory.
