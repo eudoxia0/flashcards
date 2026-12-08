@@ -50,3 +50,16 @@ C: Perceptual symbols are [modal] because [they are represented in the same syst
 ---
 
 C: Perceptual symbols are [analogical] because [their structure corresponds to that of the perceptual state that produced it].
+
+---
+
+T: mentalism
+D: the view that internal mental states are valid subjects of scientific inquiry.
+
+---
+
+C: The antonym of behaviourism is [mentalism].
+
+---
+
+C: The antonym of mentalism is [behaviourism].
