@@ -72,9 +72,5 @@ C: Perceptual states arise in [sensory-motor areas].
 
 ---
 
-C: Cognitivist symbols are [amodal] because [their structure bears no correspondence to the perceptual states that produced them].
-
----
-
 Q: Barsalou describes cognitivist symbols as "arbitrary". Why?
 A: Just as the word "chair" has no structural relation to a physical chair, cognitivist symbols have no structural relation to the perceptual state of a chair.
