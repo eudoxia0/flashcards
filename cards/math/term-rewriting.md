@@ -82,7 +82,7 @@ A: $$ R^0 = \set{(x,x) \mid x \in A} $$
 ---
 
 Q: Rewrite $x \starpath y$ in Prolog notation.
-A: $$ R^{\*}(x,y) $$
+A: $$ R^*(x,y) $$
 
 ---
 
