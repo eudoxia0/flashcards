@@ -747,3 +747,8 @@ D: surgery to move the jaw forward.
 
 T: orthognathic surgery
 D: jaw surgery.
+
+---
+
+T: antitussive
+D: term for a cough suppressant.
