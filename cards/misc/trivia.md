@@ -1054,4 +1054,4 @@ C: Unix systems represent newlines using a single [LF] character.
 
 ---
 
-C: Windows reprensets newlines using two characters: [CRLF].
+C: Windows represents newlines using two characters: [CRLF].
