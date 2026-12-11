@@ -104,11 +104,6 @@ A: Seizures.
 
 ---
 
-Q: Bupropion, formulations.
-A: IR, SR, XL.
-
----
-
 C: Bupropion is primarily metabolized by cytochrome [2B6].
 
 ---
