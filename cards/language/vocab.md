@@ -708,7 +708,7 @@ A: A collection of interesting criminal cases or causes célèbres.
 ---
 
 Q: bagatelle
-A: An insignificant thing, a trifle.
+A: An insignificant thing.
 
 ---
 
