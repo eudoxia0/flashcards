@@ -829,3 +829,8 @@ A: Characters depicted without a concrete ethnicity.
 
 Q: corniche
 A: A road on the side of a hill, where the ground slopes down on one side and up on the other.
+
+---
+
+Q: agamic
+A: Asexual.
