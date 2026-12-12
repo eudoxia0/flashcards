@@ -104,3 +104,33 @@ A: Apogee kick motor.
 
 Q: What is the purpose of an AKM?
 A: Circularize a satellite's orbit after launch.
+
+---
+
+C: Lagrange point: [L1]
+
+Location: [between P and S.]
+
+---
+
+C: Lagrange point: [L2]
+
+Location: [beyond S.]
+
+---
+
+C: Lagrange point: [L3]
+
+Location: [180° away from S, on a slightly higher orbit]
+
+---
+
+C: Lagrange point: [L4]
+
+Location: [60° ahead of S.]
+
+---
+
+C: Lagrange point: [L5]
+
+Location: [60° behind S.]
