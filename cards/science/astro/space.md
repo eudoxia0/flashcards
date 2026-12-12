@@ -134,3 +134,23 @@ Location: [60° ahead of S.]
 C: Lagrange point: [L5]
 
 Location: [60° behind S.]
+
+---
+
+Q: Δv from Earth to LEO.
+A: 9.3 km/s
+
+---
+
+Q: Δv from LEO to GEO.
+A: 3.8 km/s
+
+---
+
+Q: Δv from LEO to Lunar orbit.
+A: 4.1 km/s
+
+---
+
+Q: Δv from LEO to L5.
+A: 4.1 km/s
