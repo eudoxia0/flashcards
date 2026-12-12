@@ -1055,3 +1055,8 @@ C: Unix systems represent newlines using a single [LF] character.
 ---
 
 C: Windows represents newlines using two characters: [CRLF].
+
+---
+
+Q: What does METAR stand for?
+A: **MET**eorological **A**erodrome **R**eport.
