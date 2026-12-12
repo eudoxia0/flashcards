@@ -1060,3 +1060,8 @@ C: Windows represents newlines using two characters: [CRLF].
 
 Q: What does METAR stand for?
 A: **MET**eorological **A**erodrome **R**eport.
+
+---
+
+Q: What does NOTAM stand for?
+A: **NOT**ice **T**o **A**ir**Men**.
