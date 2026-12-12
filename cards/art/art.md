@@ -4796,22 +4796,6 @@ A: Paul Delaroche
 
 Q: Title?
 
-![](<@/art/images/Paul Delaroche—Herodias.jpg>)
-
-A: Herodias
-
----
-
-Q: Artist?
-
-![](<@/art/images/Paul Delaroche—Herodias.jpg>)
-
-A: Paul Delaroche
-
----
-
-Q: Title?
-
 ![](<@/art/images/Paul Delaroche—Napoleon abdicating at Fontainebleau.jpg>)
 
 A: Napoleon abdicating at Fontainebleau

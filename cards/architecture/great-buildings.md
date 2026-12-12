@@ -676,22 +676,6 @@ A: Norman Foster
 
 Q: Name?
 
-![](<@/architecture/images/Paul Rudolph—Lippo Centre.jpg>)
-
-A: Lippo Centre
-
----
-
-Q: Architect?
-
-![](<@/architecture/images/Paul Rudolph—Lippo Centre.jpg>)
-
-A: Paul Rudolph
-
----
-
-Q: Name?
-
 ![](<@/architecture/images/Rafael Viñoly—20 Fenchurch Street.jpg>)
 
 A: 20 Fenchurch Street
