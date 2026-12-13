@@ -12,8 +12,11 @@ A: Cleomenes I.
 
 ---
 
-Q: Who was Aristagoras?
-A: The tyrant of Miletus, who incited the Ionian revolt.
+C: Aristagoras was the tyrant of [Miletus].
+
+---
+
+C: Aristagoras incited the [Ionian] revolt.
 
 ---
 
