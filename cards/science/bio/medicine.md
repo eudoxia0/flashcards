@@ -84,7 +84,7 @@ D: a blood clot that forms _in situ_ and impedes blood flow.
 ---
 
 T: orthopantomogram
-D: A panoramic dental x-ray.
+D: a panoramic dental x-ray.
 
 ---
 
