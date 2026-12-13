@@ -64,12 +64,12 @@ D: A defect of the eye where the iris is shaped like a keyhole.
 ---
 
 T: infarction
-D: Tissue death caused by loss of blood supply.
+D: tissue death caused by loss of blood supply.
 
 ---
 
 T: infarct
-D: A lesion resulting from an infarction.
+D: a lesion resulting from an infarction.
 
 ---
 
