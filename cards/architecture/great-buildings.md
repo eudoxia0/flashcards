@@ -20,14 +20,6 @@ A: CN Tower
 
 Q: Name?
 
-![](<@/architecture/images/nil—Goldin Finance 117.jpg>)
-
-A: Goldin Finance 117
-
----
-
-Q: Name?
-
 ![](<@/architecture/images/nil—ICC Berlin.jpg>)
 
 A: ICC Berlin
