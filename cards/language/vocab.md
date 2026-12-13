@@ -533,7 +533,7 @@ A: The originator of a heresy.
 ---
 
 Q: apocryphal
-A: Of dubious authenticity, extracanonical.
+A: Of dubious authenticity.
 
 ---
 
