@@ -65,16 +65,6 @@ Symbol: [♆]
 
 ---
 
-T: aphelion
-D: the apoapsis of an orbit around the Sun.
-
----
-
-T: perihelion
-D: the periapsis of an orbit around the Sun.
-
----
-
 T: apoapsis
 D: the highest altitude point in a satellite's orbit.
 
@@ -82,6 +72,14 @@ D: the highest altitude point in a satellite's orbit.
 
 T: periapsis
 D: the lowest altitude point in a satellite's orbit.
+
+---
+
+C: The [apoapsis] of an orbit around [the Sun] is called the [aphelion].
+
+---
+
+C: The [periapsis] of an orbit around [the Sun] is called the [perihelion].
 
 ---
 
