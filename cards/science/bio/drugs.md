@@ -286,3 +286,8 @@ A: Viral immonotherapy.
 ---
 
 C: The trade name of [venlafaxine] is [Effexor].
+
+---
+
+Q: Venlafaxine, drug class.
+A: SNRI.
