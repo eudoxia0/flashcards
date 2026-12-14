@@ -282,3 +282,7 @@ C: T-VEC is a virus derived from [HSV-1].
 
 Q: T-VEC, type of therapeutic.
 A: Viral immonotherapy.
+
+---
+
+C: The trade name of [venlafaxine] is [Effexor].
