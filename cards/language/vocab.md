@@ -834,3 +834,8 @@ A: A road on the side of a hill, where the ground slopes down on one side and up
 
 Q: agamic
 A: Asexual.
+
+---
+
+Q: anthropodenial
+A: The denial of human-like cognitive traits in animals.
