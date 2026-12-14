@@ -752,3 +752,8 @@ D: jaw surgery.
 
 T: antitussive
 D: term for a cough suppressant.
+
+---
+
+T: orthostasis
+D: standing upright.
