@@ -161,16 +161,6 @@ D: a consonant articulated with the body of the tongue raised against the hard p
 
 ---
 
-T: labiodental consonant
-D: a consonant articulated with the lower lip and the upper teeth.
-
----
-
-T: dentolabial consonant
-D: a consonant articulated with the lower teeth against the upper lip.
-
----
-
 T: phone
 D: a distinct speech sound.
 
