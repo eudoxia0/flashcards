@@ -542,28 +542,8 @@ D: a door that's confusing or difficult to use, e.g. you don't know whether to p
 
 ---
 
-T: anacoluthon
-D: an unexpected break or shift in a sentence's structure.
-
----
-
 T: ariadnology
 D: Stanisław Lem's term for the theory of search engines.
-
----
-
-Q: What is an `.opf` file?
-A: An XML file for EPUB metadata.
-
----
-
-Q: An EPUB file is an archive. What kind of format?
-A: Zip.
-
----
-
-Q: What does OPF (as in an `.opf` file) stand for?
-A: Open Packaging Format.
 
 ---
 

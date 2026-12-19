@@ -3388,22 +3388,6 @@ A: John Everett Millais
 
 Q: Title?
 
-![](<@/art/images/John Everett Millais—The Princes in the Tower.jpg>)
-
-A: The Princes in the Tower
-
----
-
-Q: Artist?
-
-![](<@/art/images/John Everett Millais—The Princes in the Tower.jpg>)
-
-A: John Everett Millais
-
----
-
-Q: Title?
-
 ![](<@/art/images/John Ferguson Weir—Forging the Shaft.jpg>)
 
 A: Forging the Shaft
