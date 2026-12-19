@@ -1009,42 +1009,6 @@ A: American National Standards Institute.
 
 ---
 
-C: Codepoint: [10]
-
-Character: [line feed]
-
-C escape sequence: [`\n`]
-
----
-
-C: Codepoint: [13]
-
-Character: [carriage return]
-
-C escape sequence: [`\r`]
-
----
-
-C: Codepoint: [27]
-
-Character: [escape]
-
-C escape sequence: [`\e`]
-
----
-
-C: Codepoint: [32]
-
-Character: [space]
-
----
-
-C: Codepoint: [97]
-
-Character: [`a`]
-
----
-
 Q: What is the gaokao?
 A: China's national college entrance exam.
 

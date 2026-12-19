@@ -141,11 +141,6 @@ D: a consonant articulated with the tongue against the upper teeth.
 
 ---
 
-T: bidental consonant
-D: a consonant articulated with both the upper and lower teeth.
-
----
-
 T: blade (tongue)
 D: the part of the tongue just behind the tip.
 
