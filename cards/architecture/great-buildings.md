@@ -300,22 +300,6 @@ A: Kisho Kurokawa
 
 Q: Name?
 
-![](<@/architecture/images/Kohn Pedersen Fox—Lotte World Tower.jpg>)
-
-A: Lotte World Tower
-
----
-
-Q: Architect?
-
-![](<@/architecture/images/Kohn Pedersen Fox—Lotte World Tower.jpg>)
-
-A: Kohn Pedersen Fox
-
----
-
-Q: Name?
-
 ![](<@/architecture/images/Kohn Pedersen Fox—Roppongi Hills.jpg>)
 
 A: Roppongi Hills
@@ -325,22 +309,6 @@ A: Roppongi Hills
 Q: Architect?
 
 ![](<@/architecture/images/Kohn Pedersen Fox—Roppongi Hills.jpg>)
-
-A: Kohn Pedersen Fox
-
----
-
-Q: Name?
-
-![](<@/architecture/images/Kohn Pedersen Fox—Shanghai World Financial Center.jpg>)
-
-A: Shanghai World Financial Center
-
----
-
-Q: Architect?
-
-![](<@/architecture/images/Kohn Pedersen Fox—Shanghai World Financial Center.jpg>)
 
 A: Kohn Pedersen Fox
 
