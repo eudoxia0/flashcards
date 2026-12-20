@@ -68,18 +68,6 @@ A: `C-u`
 
 ---
 
-C: Command: [`groups`]
-
-Action: [print the groups the current user is part of.]
-
----
-
-C: Command: [`groups u`]
-
-Action: [print the groups that user `u` is part of.]
-
----
-
 Q: Command to print the MIME type of a file `f`.
 A: `file --mime-type --brief f`
 

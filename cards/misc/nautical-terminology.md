@@ -2,48 +2,6 @@
 name = 'Nautical Terminology'
 ---
 
-T: spar
-D: a pole that supports a sail.
-
----
-
-T: mast
-D: a tall, vertical spar.
-
----
-
-C: A mast is a type of [spar].
-
----
-
-T: yard
-D: a horizontal spar attached to a mast, running perpendicular to the ship's length.
-
----
-
-C: A yard is a type of [spar].
-
----
-
-T: boom
-D: a horizontal spar attached to the base of a mast that runs aft.
-
----
-
-C: A boom is a type of [spar].
-
----
-
-T: rigging
-D: the structures that support and control the sails on a ship.
-
----
-
-T: guy wire
-D: a tensioned cable that stabilizes a spar.
-
----
-
 T: fore-and-aft
 D: the axis parallel to the keel, that is, from bow to stern.
 

@@ -689,14 +689,6 @@ D: of two organisms: genetically identical.
 
 ---
 
-Q: List the three main types of leukocytes.
-A:
-- Granulocytes
-- Lymphocytes
-- Monocytes
-
----
-
 Q: What does NPO stand for?
 A: _Nil per os_, nothing by mouth.
 
