@@ -191,16 +191,6 @@ D: a consonant articulated with the apex of the tongue.
 
 ---
 
-T: laminal consonant
-D: a consonant articulated with the blade of the tongue.
-
----
-
-T: subapical consonant
-D: a consonant articulated with the underside of the apex of the tongue.
-
----
-
 T: dorsal consonant
 D: a consonant articulated with the dorsum of the tongue.
 
