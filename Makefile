@@ -58,7 +58,7 @@ check:
 	hashcards check cards
 
 drill:
-	hashcards drill cards --new-card-limit=10 --card-limit=80
+	hashcards drill cards --new-card-limit=10 --card-limit=120
 
 stats:
 	hashcards stats cards --format=json
