@@ -126,21 +126,6 @@ D: an articulator that cannot move.
 
 ---
 
-T: labial consonant
-D: a consonant where one or both lips are the active articulator.
-
----
-
-T: bilabial consonant
-D: a consonant where both lips are the active articulator.
-
----
-
-T: dental consonant
-D: a consonant articulated with the tongue against the upper teeth.
-
----
-
 T: blade (tongue)
 D: the part of the tongue just behind the tip.
 

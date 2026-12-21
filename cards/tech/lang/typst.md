@@ -58,16 +58,6 @@ A: `#title[I'm a document!]`
 
 ---
 
-Q: Syntax: define a variable `v` with a value `e`.
-A: `#let v = e`
-
----
-
-Q: Syntax: embed a variable `v`.
-A: `#v`
-
----
-
 Q: Syntax: link to a URL `u` with text `t`.
 A: `#link(u)[t]`
 
