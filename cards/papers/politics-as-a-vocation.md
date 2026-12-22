@@ -24,3 +24,15 @@ A: Traditional, charismatic, legal.
 
 Q: Explain Weber's idea of legal legitimacy.
 A: The state is legitimized by belief in the validity of rationally-created rules, and the state's competence to execute those rules.
+
+---
+
+C: Weber's "means of administration" is the political analogue of [the means of production].
+
+---
+
+Q: Explain Weber's idea of ownership of the means of administration.
+A: Two possibilities:
+
+- Means of admin owned by admin staff, as in a feudal state.
+- Means of admin owned by the ruler, and admin staff are propertyless, as in a despotism or a bureaucratic state.
