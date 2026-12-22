@@ -1,0 +1,26 @@
+---
+name = 'Politics as a Vocation'
+---
+
+Q: Weber says the state cannot be defined in terms of its ends. Why?
+A: ∀ tasks, ∃ a state that has done it. And there are no tasks peculiar to states.
+
+---
+
+Q: Weber says the state can only be defined in terms of "the specific means peculiar to it". What are those means?
+A: The use of physical force.
+
+---
+
+Q: Give Weber's definition of the state.
+A: A human community that successfully claims the monopoly of legitimate violence within a given territory.
+
+---
+
+Q: List Weber's three types of legitimacy.
+A: Traditional, charismatic, legal.
+
+---
+
+Q: Explain Weber's idea of legal legitimacy.
+A: The state is legitimized by belief in the validity of rationally-created rules, and the state's competence to execute those rules.
