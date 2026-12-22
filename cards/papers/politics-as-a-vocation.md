@@ -31,8 +31,8 @@ C: Weber's "means of administration" is the political analogue of [the means of 
 
 ---
 
-Q: Every state can be classified by ownership of the means of administration. Explain the possible cases.
-A: Two possibilities:
+Q: Explain Weber's idea of the separation of administrative staff from means of administration.
+A: In every state, either:
 
 - Means of admin owned by admin staff, as in a feudal state.
 - Means of admin owned by the ruler, and admin staff are propertyless, as in a despotism or a bureaucratic state.
@@ -41,3 +41,8 @@ A: Two possibilities:
 
 Q: What do despotisms and modern states have in common, in terms of ownership of the means of administration?
 A: In both cases, the administrative staff have no claim to own the means of administration.
+
+---
+
+Q: Weber says absolutism paves the way for the modern state. Why?
+A: First, the absolute monarch expropriates his vassals and centralizes power. Then, the expropriator is expropriated.
