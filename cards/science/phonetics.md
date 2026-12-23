@@ -214,11 +214,6 @@ A:
 
 ---
 
-T: roundedness
-D: of a vowel: the degree to which the lips are rounded.
-
----
-
 T: nasal vowel
 D: a vowel produced with a lowered velum.
 
@@ -246,8 +241,3 @@ D: a speech sound where an articulator is rapidly thrown against another.
 
 Q: Define: gingival.
 A: Pertaining to the gums.
-
----
-
-T: interdental
-D: a type of articulation where the apex of the tongue protrudes slightly between the upper and lower teeth.
