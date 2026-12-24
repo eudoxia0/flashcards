@@ -106,22 +106,6 @@ A: Alfred Stevens
 
 ---
 
-Q: Artist?
-
-![](<@/art/images/Allan Ramsay—Portrait of David Hume (1754) (skip).jpg>)
-
-A: Allan Ramsay
-
----
-
-Q: Artist?
-
-![](<@/art/images/Allan Ramsay—Portrait of David Hume (1766) (skip).jpg>)
-
-A: Allan Ramsay
-
----
-
 Q: Title?
 
 ![](<@/art/images/Anthony van Dyck—Charles I in Three Positions.webp>)
