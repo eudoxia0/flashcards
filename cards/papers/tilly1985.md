@@ -17,14 +17,6 @@ A: Differences in: taxation difficulty, expense of the particular kind of armed 
 
 ---
 
-C: Braudel: "Behind piracy on the seas acted [cities and city-states]."
-
----
-
-C: Braudel: "Behind banditry, that terrestrial piracy, appeared the continual aid of [lords]."
-
----
-
 Q: List Tilly's four activities characteristic of states.
 A: War-making, state-making, protection, extraction.
 
