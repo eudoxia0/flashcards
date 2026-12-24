@@ -37,28 +37,23 @@ A: $5.5 \eV$
 
 ---
 
-Q: Energy content of hydrogen in $\text{MJ}/\text{kg}$.
-A: $140 \,\text{MJ}/\text{kg}$
+C: The energy content of hydrogen is [140] MJ/kg.
 
 ---
 
-Q: Energy content of methane in $\text{MJ}/\text{kg}$.
-A: $55 \,\text{MJ}/\text{kg}$
+C: The energy content of methane is [55] MJ/kg.
 
 ---
 
-Q: Energy content of ethanol in $\text{MJ}/\text{kg}$.
-A: $30 \,\text{MJ}/\text{kg}$
+C: The energy content of gasoline is [46] MJ/kg.
 
 ---
 
-Q: Energy content of gasoline in $\text{MJ}/\text{kg}$.
-A: $46 \,\text{MJ}/\text{kg}$
+C: The energy content of ethanol is [30] MJ/kg.
 
 ---
 
-Q: Energy content of wood in $\text{MJ}/\text{kg}$.
-A: $20 \,\text{MJ}/\text{kg}$
+C: The energy content of wood is [20] MJ/kg.
 
 ---
 
