@@ -843,4 +843,4 @@ A: The denial of human-like cognitive traits in animals.
 ---
 
 Q: _auri sacra fames_
-A: "The accursed hunger for cold".
+A: "The accursed hunger for gold".
