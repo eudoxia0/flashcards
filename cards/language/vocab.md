@@ -23,7 +23,7 @@ A: Before the event.
 ---
 
 Q: _menhera_
-A: Japanese slang, from 'mental health', describes a fictional character with a mental disorder.
+A: A fictional character with a mental disorder.
 
 ---
 
