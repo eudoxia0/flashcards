@@ -633,8 +633,8 @@ A: A word that modifies a verb, adjective, or other adverb.
 
 ---
 
-Q: denpa
-A: Fiction about madness, isolation, and alienation from reality.
+Q: _denpa_
+A: Fiction about madness and alienation from reality.
 
 ---
 
