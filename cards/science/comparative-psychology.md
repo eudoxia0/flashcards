@@ -35,3 +35,8 @@ D: the study of the relationship of body size to other traits of the animal.
 
 T: homology
 D: a trait shared by two or more taxa due to common ancestry.
+
+---
+
+T: homoplasy
+D: a trait shared by two or more taxa that is not present in their most recent common ancestor.
