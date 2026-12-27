@@ -30,3 +30,8 @@ D: the idea that behaviour should not be explained by complex cognitive processe
 
 T: allometry
 D: the study of the relationship of body size to other traits of the animal.
+
+---
+
+T: homology
+D: a trait shared by two or more taxa due to common ancestry.
