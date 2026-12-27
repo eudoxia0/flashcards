@@ -20,3 +20,8 @@ D: the tendency of an organism to remain in or habitually return to an area.
 
 Q: Define: _scala naturae_.
 A: The idea that life is organized in a ladder of increasing complexity.
+
+---
+
+T: Morgan's Canon
+D: the idea that behaviour should not be explained by complex cognitive processes, if simpler ones can explain it.
