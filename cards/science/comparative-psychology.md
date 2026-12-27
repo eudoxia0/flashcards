@@ -15,3 +15,8 @@ D: the study of animal behaviour.
 
 T: philopatry
 D: the tendency of an organism to remain in or habitually return to an area.
+
+---
+
+Q: Define: _scala naturae_.
+A: The idea that life is organized in a ladder of increasing complexity.
