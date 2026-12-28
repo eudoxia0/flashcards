@@ -49,3 +49,35 @@ C: 1 kn = [0.5] m/s
 ---
 
 C: 1 parsec = [3.26] light years.
+
+---
+
+C: 1 lightsecond = [300,000] km
+
+---
+
+C: 1 lightday = [26 billion] km
+
+---
+
+C: 1 lightday = [173] AU
+
+---
+
+C: 1 kilosecond = [17] minutes
+
+---
+
+C: 1 megasecond = [11] days
+
+---
+
+C: 1 gigasecond = [31] years
+
+---
+
+C: 1 terasecond = [31,000] years
+
+---
+
+C: 1 day = [86] kiloseconds
