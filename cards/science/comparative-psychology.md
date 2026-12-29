@@ -49,3 +49,7 @@ A: The sensory world an animal experiences.
 ---
 
 C: An animal that eats leaves is called [folivorous].
+
+---
+
+C: An animal that eats seeds is called [granivorous].
