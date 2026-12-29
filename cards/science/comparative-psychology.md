@@ -58,3 +58,8 @@ C: An animal that eats seeds is called [granivorous].
 
 T: principle of proper mass
 D: the idea that the amount of neural tissue dedicated to a particular function is proportional to the demand for that function.
+
+---
+
+Q: Describe the Wason selection task.
+A: You have four cards, each with a number on one side, and a colour on the other. Hypothesis: "if a card has an even number, the other side is blue". Select which cards to flip to test the hypothesis.
