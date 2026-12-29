@@ -63,3 +63,33 @@ D: the idea that the amount of neural tissue dedicated to a particular function 
 
 Q: Describe the Wason selection task.
 A: You have four cards, each with a number on one side, and a colour on the other. Hypothesis: "if a card has an even number, the other side is blue". Select which cards to flip to test the hypothesis.
+
+---
+
+Q: Mnemonic for Tinbergen's four questions.
+A: MFOP.
+
+---
+
+Q: List Tinbergen's four questions.
+A: Mechanism, function, ontogeny, philogeny.
+
+---
+
+Q: Tinbergen's Mechanism question.
+A: "What is the proximate cause of the animal doing X?"
+
+---
+
+Q: Tinbergen's Function question.
+A: "What is the adaptive purpose of the animal doing X?"
+
+---
+
+Q: Tinbergen's Ontogeny question.
+A: "How do genes and experience combine to make the animal do X?"
+
+---
+
+Q: Tinbergen's Phylogeny question.
+A: "How did the animal evolve to do X?"
