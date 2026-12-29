@@ -45,3 +45,7 @@ D: a trait shared by two or more taxa that is not present in their most recent c
 
 Q: Define: _umwelt_.
 A: The sensory world an animal experiences.
+
+---
+
+C: An animal that eats leaves is called [folivorous].
