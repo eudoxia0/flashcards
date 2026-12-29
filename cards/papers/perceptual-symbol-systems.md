@@ -159,3 +159,8 @@ A: In a perceptual symbol system, perceptual memory is the only kind of memory.
 
 T: Müller-Lyer illusion
 D: the optical illusion where two lines of equal length look different because of fins on their ends.
+
+---
+
+Q: The Müller-Lyer illusion illustrates the principle of cognitive impenetrability. Why?
+A: Knowing the lines are the same length doesn't make the illusion go away.
