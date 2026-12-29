@@ -53,11 +53,6 @@ C: Once a [perceptual state] arises, a subset of it is extracted via [selective 
 
 ---
 
-Q: Why does Barsalou describe perceptual symbols as "modal"?
-A: Because perceptual symbols, and the perceptual states that produced them, are represented in the same systems.
-
----
-
 C: Perceptual symbols are [analogical] because [their structure corresponds to that of the perceptual state that produced it].
 
 ---
