@@ -58,3 +58,8 @@ C: An animal that eats seeds is called [granivorous].
 
 T: principle of proper mass
 D: the idea that the amount of neural tissue dedicated to a particular function is proportional to the demand for that function.
+
+---
+
+T: ultrastructure
+D: biological structure too small for optical microscopy.
