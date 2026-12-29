@@ -219,3 +219,8 @@ A: Excessive lethality compromises reproduction.
 ---
 
 C: Fibroblasts are found in [connective tissue].
+
+---
+
+T: ultrastructure
+D: biological structure too small for optical microscopy.
