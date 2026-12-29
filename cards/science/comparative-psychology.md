@@ -93,3 +93,8 @@ A: "How do genes and experience combine to make the animal do X?"
 
 Q: Tinbergen's Phylogeny question.
 A: "How did the animal evolve to do X?"
+
+---
+
+Q: Define: search image.
+A: When searching the visual field, a mental image of the object sought.
