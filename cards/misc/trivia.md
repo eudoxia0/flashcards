@@ -1009,3 +1009,11 @@ A: **MET**eorological **A**erodrome **R**eport.
 
 Q: What does NOTAM stand for?
 A: **NO**tice **T**o **A**ir**Men**.
+
+---
+
+Q: What is this symbol called?
+
+𓋹
+
+A: The ankh.
