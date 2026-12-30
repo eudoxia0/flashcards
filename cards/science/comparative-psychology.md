@@ -98,3 +98,80 @@ A: "How did the animal evolve to do X?"
 
 Q: Define: search image.
 A: When searching the visual field, a mental image of the object sought.
+
+---
+
+C: Operant conditioning is also called [instrumental] conditioning.
+
+---
+
+C: Instrumental conditioning is also called [operant] conditioning.
+
+---
+
+
+C: Classical conditioning is also called [Pavlovian] conditioning.
+
+---
+
+C: Pavlovian conditioning is also called [classical] conditioning.
+
+---
+
+T: operant conditioning
+D: a learning process whereby behaviour is modified by its association with reinforcement/punishment.
+
+---
+
+Q: Define: reinforcement.
+A: An action that makes the animal's behaviour more likely to occur.
+
+---
+
+Q: Define: punishment.
+A: An action that makes the animal's behaviour less likely to occur.
+
+---
+
+Q: Define: positive reinforcement.
+A: Adding a pleasant stimulus.
+
+---
+
+Q: Define: negative reinforcement.
+A: Removing an aversive stimulus.
+
+---
+
+Q: Define: positive punishment.
+A: Adding an aversive stimulus
+
+---
+
+Q: Define: negative punishment.
+A: Removing a pleasant stimulus.
+
+---
+
+T: unconditioned stimulus (US)
+D: a biologically potent stimulus, e.g. food.
+
+---
+
+T: unconditioned response (UR)
+D: the innate response to a US, e.g. salivating in response to food.
+
+---
+
+T: conditioned stimulus (CS)
+D: an arbitrary biologically-neutral stimulus, e.g. the sound of a bell.
+
+---
+
+T: conditioned response (CR)
+D: a response to a CS acquired through experience.
+
+---
+
+T: classical conditioning
+D: a process whereby a US is paired with a CS, so that over time, the CS will triger the UR.
