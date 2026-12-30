@@ -175,3 +175,13 @@ D: a response to a CS acquired through experience.
 
 T: classical conditioning
 D: a process whereby a US is paired with a CS, so that over time, the CS will triger the UR.
+
+---
+
+Q: What does GPLT stand for?
+A: General process learning theory.
+
+---
+
+T: general process learning theory
+D: the theory that learning is based on a few general, domain-agnostic processes (S-R, association).
