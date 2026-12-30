@@ -84,14 +84,6 @@ A: Tokyo Tower
 
 Q: Name?
 
-![](<@/architecture/images/nil—Trade Tower.jpg>)
-
-A: Trade Tower
-
----
-
-Q: Name?
-
 ![](<@/architecture/images/Adrian Smith—Burj Khalifa.jpg>)
 
 A: Burj Khalifa
