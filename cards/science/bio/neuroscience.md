@@ -210,3 +210,8 @@ D: any volume of a nervous system made up of unmyelinated axons, dendrites, glia
 
 T: mushroom bodies
 D: a pair of neuropil structures found in some insects, which are involved in olfactory learning and memory.
+
+---
+
+T: Kenyon cell
+D: the main type of cell found in mushroom bodies.
