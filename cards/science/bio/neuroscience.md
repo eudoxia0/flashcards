@@ -213,5 +213,20 @@ D: a pair of neuropil structures found in some insects, which are involved in ol
 
 ---
 
+Q: Mushroom bodies are made of what kind of tissue?
+A: Neuropil.
+
+---
+
+Q: Function of the mushroom bodies?
+A: Olfactory learning and memory.
+
+---
+
+Q: Mushroom bodies are found in what species?
+A: Most arthropods and some annelids.
+
+---
+
 T: Kenyon cell
 D: the main type of cell found in mushroom bodies.
