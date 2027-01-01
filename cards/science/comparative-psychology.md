@@ -200,3 +200,8 @@ D: the movement of an organism in response to gravity.
 
 T: positive geotaxis
 D: the tendency of an organism to move towards the ground.
+
+---
+
+T: negative geotaxis
+D: the tendency of an organism to move away from the ground.
