@@ -757,3 +757,7 @@ C: Insulin was discovered in the year [1921].
 ---
 
 C: Insulin was first used on a human in the year [1922].
+
+---
+
+C: Clinical use of penicillin began in the year [1941].
