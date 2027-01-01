@@ -765,3 +765,12 @@ C: Penicillin was discovered in the year [1928].
 ---
 
 C: Clinical use of penicillin began in the year [1941].
+
+---
+
+T: canonical babbling
+D: a stage of infant development where babies make sounds like "mama" and "dada".
+
+---
+
+C: Canonical babbling begins between [five] and [ten] months.
