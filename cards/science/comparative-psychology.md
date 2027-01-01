@@ -185,3 +185,8 @@ A: General process learning theory.
 
 T: general process learning theory
 D: the theory that learning is based on a few general, domain-agnostic processes (S-R, association).
+
+---
+
+T: phylotypic stage
+D: the developmental stage where embryos of the same phylum look the same.
