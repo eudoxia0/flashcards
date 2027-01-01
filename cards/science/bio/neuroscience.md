@@ -195,3 +195,8 @@ A: ~200,000
 
 Q: How do SSRIs work?
 A: SSRIs inhibit SERT and increase serotonin activity.
+
+---
+
+Q: Define: intrinsic neuron.
+A: A neuron whose body, dendrites, and axon stay entirely within an organ.
