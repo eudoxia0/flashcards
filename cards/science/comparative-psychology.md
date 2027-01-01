@@ -190,3 +190,8 @@ D: the theory that learning is based on a few general, domain-agnostic processes
 
 T: phylotypic stage
 D: the developmental stage where embryos of the same phylum look the same.
+
+---
+
+T: geotaxis
+D: the movement of an organism in response to gravity.
